@@ -1,9 +1,9 @@
 # EXT-REMOVER
-**NOTE: THIS LIST IS VERY OUTDATED AND MISSING A LOT OF STUFF. TO SEE A FULL COLLECTION, JOIN TITANIUM NETWORK <a href="https://discord.gg/unblock">HERE</a>.** <br>
+**NOTE: THIS LIST IS NO LONGER UPDATED, SO IS EXTREMELY OUTDATED (LAST MAJOR UPDATE WAS IN 2025). TO SEE A FULL COLLECTION OF EXPLOITS, JOIN TITANIUM NETWORK <a href="https://discord.gg/unblock">HERE</a>.** <br>
 
-This is a curated list of exploits for ChromeOS. It started with LTBEEF, and now there are more! Some of these exploits can destroy your computer if misused. So PLEASE, PLEASE make sure you follow these instructions very carefully!
+This is a curated list of exploits for ChromeOS. It started with LTBEEF in 2022, but more was added over time.
 
-<b>Need help? Ask [here](https://github.com/3kh0/ext-remover/discussions)! (Note: the discussions in this repo are very inactive; you will probably not get any replies if you try making a post there.) </b>
+Some of these exploits can destroy your computer, if misused. Make sure you follow the instructions provided very carefully.
 
 Please use these only when you have permission - I (3kh0) do not condone the use of any exploits for illegal purposes!
 
